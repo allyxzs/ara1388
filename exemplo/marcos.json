@@ -1,0 +1,46 @@
+{
+  "places": [
+    {
+      "name": "Old Customs House",
+      "century": 18,
+      "theme": "trade",
+      "x": 18,
+      "y": 72
+    },
+    {
+      "name": "Hilltop Chapel",
+      "century": 17,
+      "theme": "faith",
+      "x": 72,
+      "y": 18
+    },
+    {
+      "name": "Aqueduct Arches",
+      "century": 18,
+      "theme": "water",
+      "x": 44,
+      "y": 40
+    },
+    {
+      "name": "Foundry Chimney",
+      "century": 19,
+      "theme": "industry",
+      "x": 82,
+      "y": 64
+    },
+    {
+      "name": "Market Cross",
+      "century": 18,
+      "theme": "trade",
+      "x": 30,
+      "y": 58
+    },
+    {
+      "name": "Lighthouse Steps",
+      "century": 19,
+      "theme": "sea",
+      "x": 10,
+      "y": 22
+    }
+  ]
+}
